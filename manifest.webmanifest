@@ -1,0 +1,9 @@
+{
+  "name": "로마서 100일 100독",
+  "short_name": "로마서 100독",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#f4f7f4",
+  "theme_color": "#173b2b",
+  "lang": "ko-KR"
+}
